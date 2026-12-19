@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://highball-blue.vercel.app/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="블루아워 3기 부원 모집 — 12월 겨울 시즌 시작, 초심자 환영, 회비 없음">
+<meta property="og:image:alt" content="블루아워 — 합주실의 건반 위 손, 밴드 명곡 아카이브와 격주 합주">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="BLUE HOUR — 대학생·직장인 20대 연합밴드 3기 모집">
 <meta name="twitter:description" content="12월부터 겨울 시즌 합주. 방학 맞춰 합류 환영 · 회비 없음 · ~12.20 마감">
@@ -283,7 +283,16 @@
     border: 1px solid rgba(209, 154, 107, 0.2);
     box-shadow: 0 20px 50px -20px rgba(164, 100, 47, 0.4);
   }
-  .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .video-embed iframe, .video-embed video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.rehearsal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 2.5rem; }
+.rehearsal-grid figure { margin: 0; position: relative; overflow: hidden; border-radius: 10px; aspect-ratio: 4 / 5; background: #101935; }
+.rehearsal-grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rehearsal-grid figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem .9rem .75rem; font-size: .82rem; font-weight: 600; color: #fff9ee; background: linear-gradient(transparent, rgba(12,18,40,.82)); }
+.archive-cta { border: 1px solid rgba(120,150,220,.35); border-radius: 14px; padding: 1.6rem 1.5rem; margin-bottom: 2rem; }
+.archive-cta-label { font-family: 'Space Mono', monospace; font-size: .75rem; letter-spacing: .16em; color: var(--gold-text); margin: 0 0 .5rem; }
+.archive-cta-title { font-size: 1.25rem; font-weight: 800; margin: 0 0 .5rem; }
+.archive-cta-sub { font-size: .92rem; color: var(--text-muted); line-height: 1.8; margin: 0 0 1.1rem; }
+@media (max-width: 640px) { .rehearsal-grid { grid-template-columns: repeat(2, 1fr); } }
 
 
 
@@ -1052,12 +1061,9 @@
   <div class="hero-bg"></div>
   <div class="hero-split">
     <div class="hero-poster">
-      <img src="images/poster-collage.jpg" alt="블루아워 3기 부원 모집 포스터 — 12월 20일 마감" width="1054" height="1492" fetchpriority="high">
+      <img src="images/hero-rehearsal.jpg" alt="합주실의 드럼, 건반, 기타" width="1054" height="1492" fetchpriority="high">
     </div>
     <div class="hero-content">
-      <p class="rename-note">
-        밴드 이름을 <s>하이볼 블루</s>에서 <b>블루아워</b>로 바꿨어요 · 모집과 활동은 그대로 이어집니다
-      </p>
       <p class="hero-tag">🌆 연합 취미밴드 — Seoul, 2026</p>
       <h1 class="hero-title"><span class="l1">BLUE</span> <span class="l2">HOUR</span></h1>
       <p class="hero-subtitle">해가 지고 뜨기 전, 가장 푸른 한 시간</p>
@@ -1101,7 +1107,7 @@
 
           <div class="poster-cta-actions">
             <a href="https://forms.gle/QJ2ubzY75XRUnh5k7" target="_blank" class="btn-primary" data-closed-text="4기 소식 받기 →">지원하기 →</a>
-            <a href="https://www.youtube.com/@highballblue" target="_blank" class="btn-secondary">활동 영상 보기 ↗</a>
+            <a href="https://www.instagram.com/bluehour.band.archive/" target="_blank" rel="noopener" class="btn-secondary">명곡 아카이브 보기 ↗</a>
           </div>
         </div>
     </div>
@@ -1572,7 +1578,7 @@
     <div class="sig-plan fade-in">
       <span class="sig-plan-icon">🎙️</span>
       <p class="sig-plan-text">
-        지금 들리는 두 곡은 <strong>데모 스케치</strong>예요.
+        지금 들리는 두 곡은 AI로 뼈대를 잡은 <strong>데모 스케치</strong>예요.
         3기와 함께 <strong>코드를 새로 따고, 직접 녹음하고, 후가공까지</strong> 거쳐
         블루아워의 음원으로 완성할 예정입니다. 완성된 곡은 <strong>음원 아카이빙</strong>으로 남겨요.
       </p>
@@ -1586,7 +1592,7 @@
           <h2 class="sig-title">한여름밤의 꿈</h2>
           <p class="sig-sub">새벽 네 시의 파랑, 우린 그런 계절 🌌</p>
           <p class="sig-quote">
-            "식어버린 하이볼 잔의 얼음이<br>천천히 녹아내리듯"
+            "에어컨 소리만 남은 방,<br>새벽 세 시의 형광등"
           </p>
           <p class="sig-desc">
             낮의 뜨거움이 모두 식어버린 새벽 세 시, 잠들지 못하는 방 안에서 느끼는 아련함과 쓸쓸함.
@@ -1614,7 +1620,7 @@
             "스무 번 틀려도 웃으며 맞춰가 —<br>
             어제는 남이었지만 오늘은 밴드가 돼."<br><br>
             처음 만난 사람들이 같은 박자 위에서 하나가 되는 순간.
-            블루아워의 <strong>오픈 합주</strong>를 담았습니다.
+            블루아워의 <strong>합주실</strong>을 담았습니다.
           </p>
           <a href="https://youtu.be/ONKyTBpOZjY" target="_blank" rel="noopener" class="btn-secondary">데모 들어보기 ↗</a>
         </div>
@@ -1633,18 +1639,34 @@
 
 <section class="in-group video-section" id="video">
   <div class="container">
-    <h2 class="block-title">무대 위의<br>블루아워</h2>
-    <p class="video-intro fade-in">방구석 연주를 넘어, 실제 무대와 버스킹으로. 블루아워의 합주와 공연 영상을 만나보세요.</p>
+    <h2 class="block-title">합주실의<br>블루아워</h2>
+    <p class="video-intro fade-in">얼굴 대신 손과 소리로 인사드려요. 실제 합주실에서 찍은 기록입니다.</p>
 
     <div class="video-main fade-in">
       <div class="video-embed">
-        <iframe src="https://www.youtube.com/embed/pq8gn-D2MSk" title="블루아워 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <video src="images/rehearsal/rehearsal-loop.mp4" poster="images/rehearsal/rehearsal-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="건반, 베이스, 기타, 드럼 합주 장면"></video>
       </div>
     </div>
 
+    <div class="rehearsal-grid fade-in">
+      <figure><img src="images/rehearsal/door.jpg" alt="합주실로 내려가는 계단 입구" loading="lazy"><figcaption>격주 한 번, 이 계단을 내려가요</figcaption></figure>
+      <figure><img src="images/rehearsal/amp.jpg" alt="믹서와 기타 앰프" loading="lazy"><figcaption>앰프에 불이 들어오면 시작</figcaption></figure>
+      <figure><img src="images/rehearsal/drums.jpg" alt="드럼 세트" loading="lazy"><figcaption>드럼</figcaption></figure>
+      <figure><img src="images/rehearsal/keys.jpg" alt="건반을 치는 손" loading="lazy"><figcaption>건반</figcaption></figure>
+      <figure><img src="images/rehearsal/guitar2.jpg" alt="일렉기타를 치는 손" loading="lazy"><figcaption>기타</figcaption></figure>
+      <figure><img src="images/rehearsal/bass.jpg" alt="베이스를 치는 손" loading="lazy"><figcaption>베이스</figcaption></figure>
+    </div>
+
+    <div class="archive-cta fade-in">
+      <p class="archive-cta-label">BLUE HOUR ARCHIVE</p>
+      <p class="archive-cta-title">언젠가 꼭 밴드로 연주하고 싶은 1,000곡</p>
+      <p class="archive-cta-sub">인디 · J-ROCK · 애니 OST · 추억의 명곡을 하나씩 쌓고 있어요. 댓글로 추천해 주신 곡은 직접 합주해서 올립니다.</p>
+      <a href="https://www.instagram.com/bluehour.band.archive/" target="_blank" rel="noopener" class="btn-primary">인스타그램에서 보기 ↗</a>
+    </div>
+
     <p class="video-channel fade-in">
-      더 많은 합주 · 공연 영상은
-      <a href="https://www.youtube.com/@highballblue" target="_blank" rel="noopener">유튜브 채널</a>에 있어요 ↗
+      더 많은 합주 영상과 자작곡 데모는
+      <a href="https://www.youtube.com/channel/UCh7r3OSDeOZjXNOSsdO2LVg" target="_blank" rel="noopener">유튜브 채널</a>에 있어요 ↗
     </p>
   </div>
 </section>
@@ -1725,7 +1747,8 @@
       <p class="footer-staff">운영진 5명(직장인 3 · 대학생 2)이 직접 꾸리는 자치 밴드 — 종교 · 정치 · 시민단체와 무관합니다.</p>
     </div>
     <div class="footer-links">
-      <a href="https://www.youtube.com/@highballblue" target="_blank">YouTube</a>
+      <a href="https://www.instagram.com/bluehour.band.archive/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/channel/UCh7r3OSDeOZjXNOSsdO2LVg" target="_blank" rel="noopener">YouTube</a>
       <a href="https://forms.gle/QJ2ubzY75XRUnh5k7" target="_blank">지원 폼</a>
       <a href="mailto:bandwithme3@gmail.com">문의 메일</a>
     </div>
@@ -2482,7 +2505,7 @@ const DEADLINE = new Date('2026-12-20T23:59:59+09:00');
 
 /* 마감 후 지원 버튼이 향할 곳.
    3기 대기 폼을 만들면 그 주소로 바꾸세요. 지금은 유튜브 채널로 보냅니다. */
-const POST_DEADLINE_URL = 'https://www.youtube.com/@highballblue';
+const POST_DEADLINE_URL = 'https://www.instagram.com/bluehour.band.archive/';
 
 /* 마감일이 지나면 data-closed-text가 달린 요소의 문구를 바꾸고,
    지원 링크는 POST_DEADLINE_URL로 돌립니다. */
