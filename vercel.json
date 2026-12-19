@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "highball-blue.vercel.app" }], "destination": "https://bluehour-band.vercel.app/:path*", "permanent": true }
+  ]
+}
